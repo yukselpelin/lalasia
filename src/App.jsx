@@ -7,9 +7,12 @@ import ProductDetail from './pages/ProductDetail'
 import Service from './pages/Service'
 import ArticleDetail from './pages/ArticleDetail'
 import Article from './pages/Article'
+import Notfound from './components/Notfound'
+import Navbar from './components/navbar/Navbar'
 const App = () => {
   return (
     <BrowserRouter>
+      <Navbar/>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutUs />} />
@@ -18,6 +21,7 @@ const App = () => {
         <Route path="/service" element={<Service />} />
         <Route path="/articleDetail" element={<ArticleDetail />} />
         <Route path="/article/" element={<Article />} />
+        <Route path="/*" element={<Notfound />} />
       </Routes>
     </BrowserRouter>
   )

@@ -1,9 +1,8 @@
 import React from 'react'
-import Navbar from '../components/navbar/Navbar.jsx'
 
 const Home = () => {
   return (
-    <Navbar/>
+ <h1>home</h1>
   )
 }
 

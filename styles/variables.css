@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Eudoxus';
+    src: url('../src/fonts/EudoxusSans-Medium-BF659b6cb1c14cb.ttf');
+}
+
+:root{
+    /* fonts */
+   --primary-font: 'Eudoxus';
+   /* colors */
+   --primary-color: #FF0000;    
+
+   /* sizes */
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-base: 16px;
+    --font-size-lg: 18px;
+    --font-size-xl: 20px;
+}

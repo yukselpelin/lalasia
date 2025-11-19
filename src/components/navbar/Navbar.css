@@ -1,0 +1,24 @@
+ @import "./../../../styles/index.css";
+ 
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 90%;
+    margin: auto;
+    width: 100%;
+    margin: auto;
+}
+
+.navList{
+    display: flex;
+    gap: 20px;
+    max-width: 461px;
+    width: 100%;
+}
+
+.navList li{
+    list-style: none;
+    font-family: var(--primary-font);
+}
+

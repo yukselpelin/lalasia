@@ -1,0 +1,22 @@
+{
+    "benefits": [
+        {
+            "id": 1,
+            "name": "Benefit 1",
+            "description": "Description 1",
+            "image": "https://via.placeholder.com/150"
+        },
+        {
+            "id": 2,
+            "name": "Benefit 2",
+            "description": "Description 2",
+            "image": "https://via.placeholder.com/150"
+        },
+        {
+            "id": 3,
+            "name": "Benefit 3",
+            "description": "Description 3",
+            "image": "https://via.placeholder.com/150"
+        }
+    ]
+}
